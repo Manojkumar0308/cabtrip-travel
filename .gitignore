@@ -1,0 +1,157 @@
+# ==========================================
+# Flutter / Dart
+# ==========================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+generated_plugin_registrant.dart
+
+# Local environment and credentials
+.env
+.env.*
+*.keystore
+*.jks
+*.pem
+*.p12
+*.key
+*.crt
+
+# ==========================================
+# Android
+# ==========================================
+android/.gradle/
+android/app/build/
+android/local.properties
+android/key.properties
+android/captures/
+android/.idea/
+android/.settings/
+android/.classpath
+android/.project
+
+# Gradle wrapper and caches
+.gradle/
+**/gradle-app.setting
+gradlew
+gradlew.bat
+gradle-wrapper.jar
+gradle-wrapper.properties
+
+# ==========================================
+# iOS / macOS
+# ==========================================
+ios/Flutter/.symlinks/
+ios/Pods/
+ios/Runner/GeneratedPluginRegistrant.*
+ios/Runner.xcworkspace/
+ios/build/
+ios/.generated/
+ios/.symlinks/
+ios/Podfile.lock
+ios/Runner.xcodeproj/project.xcworkspace/
+ios/Runner.xcodeproj/xcuserdata/
+ios/.dart_tool/
+ios/.idea/
+
+# CocoaPods
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+!default.mode1v3
+!default.mode2v3
+!default.pbxuser
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+
+# macOS
+macos/Flutter/ephemeral/
+macos/Pods/
+macos/build/
+macos/Runner/GeneratedPluginRegistrant.*
+macos/Runner.xcworkspace/
+macos/Podfile.lock
+macos/.dart_tool/
+macos/.idea/
+
+# ==========================================
+# Web
+# ==========================================
+web/.dart_tool/
+web/.idea/
+web/.vscode/
+web/build/
+
+# ==========================================
+# Windows
+# ==========================================
+windows/flutter/ephemeral/
+windows/build/
+windows/.dart_tool/
+windows/.idea/
+
+# ==========================================
+# Linux
+# ==========================================
+linux/flutter/ephemeral/
+linux/build/
+linux/.dart_tool/
+linux/.idea/
+
+# ==========================================
+# Firebase / Secrets / Keys
+# ==========================================
+firebase_app_id_file.json
+google-services.json
+GoogleService-Info.plist
+**/google-services.json
+**/GoogleService-Info.plist
+service-account.json
+firebase_options.dart
+**/firebase_app_id_file.json
+
+# ==========================================
+# IDE / Editor Settings
+# ==========================================
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*.swn
+*.bak
+*.tmp
+
+# ==========================================
+# Logs / Misc
+# ==========================================
+*.log
+*.tmp
+*.temp
+*.orig
+*.DS_Store
+*.lock
+*.bak
+*.old
+*.rej
+
+# ==========================================
+# Output & Distribution
+# ==========================================
+*.aab
+*.apk
+*.dSYM.zip
+*.symbols.zip
+outputs/
+release/
+app-release.apk
+app-release.aab

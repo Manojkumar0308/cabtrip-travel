@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Firebase Auth shared prefs often look like these: -->
+    <exclude domain="sharedpref" path="com.google.firebase.auth.xml"/>
+    <exclude domain="sharedpref" path="com.google.firebase.app.xml"/>
+
+    <!-- If you use flutter_secure_storage or your own prefs names, exclude them too -->
+    <exclude domain="sharedpref" path="FlutterSecureStorage.xml"/>
+    <exclude domain="sharedpref" path="your_prefs_name.xml"/>
+    <!-- If you write tokens to files, exclude those as well -->
+    <!-- <exclude domain="file" path="tokens/"/> -->
+</full-backup-content>
